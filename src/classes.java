@@ -6,12 +6,16 @@ public abstract class classes {
     public void mostrarAtributos() {
         System.out.println("Força: " + forca);
         System.out.println("Destreza: " + destreza);
-        System.out.println("Sabedoria: " + sabedoria);
         System.out.println("Inteligência: " + inteligencia);
         System.out.println("Carisma: " + carisma);
         System.out.println("Resistência: " + resistencia);
         System.out.println("Fé: " + fe);
     }
+
+    public void atacar() {
+        System.out.println("Atacou!");
+    }
+
 
     //CAVALEIRO============================================================================================
 
@@ -20,12 +24,15 @@ public abstract class classes {
     public Cavaleiro() {
         this.forca = 8;
         this.destreza = 5;
-        this.sabedoria = 4;
         this.inteligencia = 4;
         this.carisma = 6;
         this.resistencia = 8;
         this.fe = 5;
         }
+    
+    public void espadada(){
+        System.out.println("Espadada!");
+    }
     }
 
     //MONGE============================================================================================
@@ -35,12 +42,15 @@ public abstract class classes {
     public Monge() {
         this.forca = 3;
         this.destreza = 4;
-        this.sabedoria = 8;
-        this.inteligencia = 7;
+        this.inteligencia = 9;
         this.carisma = 6;
         this.resistencia = 4;
         this.fe = 10;
         }
+
+    public void benca(){
+        System.out.println("Benção!");
+    }
     }
 
     //ARQUEIRO============================================================================================
@@ -48,14 +58,17 @@ public abstract class classes {
     public class Arqueiro extends classes {
 
     public Arqueiro() {
-        forca = 6;
-        destreza = 9;
-        sabedoria = 5;
-        inteligencia = 5;
-        carisma = 4;
-        resistencia = 5;
-        fe = 4;
+        this.forca = 6;
+        this.destreza = 9;
+        this.inteligencia = 5;
+        this.carisma = 4;
+        this.resistencia = 5;
+        this.fe = 4;
         }
+
+    public void flechada(){
+        System.out.println("Flechada!");
+    }
     }
 
     //BARDO===============================================================================================
@@ -63,14 +76,17 @@ public abstract class classes {
     public class Bardo extends classes {
 
     public Bardo() {
-        forca = 4;
-        destreza = 6;
-        sabedoria = 5;
-        inteligencia = 6;
-        carisma = 10;
-        resistencia = 4;
-        fe = 5;
+        this.forca = 4;
+        this.destreza = 6;
+        this.inteligencia = 6;
+        this.carisma = 10;
+        this.resistencia = 4;
+        this.fe = 5;
         }
+    
+    public void cantanda(){
+        System.out.println("Cantada!");
+    }
     }
 
     //GNOSTICO============================================================================================
@@ -78,14 +94,22 @@ public abstract class classes {
     public class Gnostico extends classes {
 
     public Gnostico() {
-        forca = 3;
-        destreza = 4;
-        sabedoria = 7;
-        inteligencia = 10;
-        carisma = 4;
-        resistencia = 3;
-        fe = 2;
+        this.forca = 3;
+        this.destreza = 4;
+        this.inteligencia = 8;
+        this.carisma = 4;
+        this.resistencia = 3;
+        this.fe = 2;
         }
+
+    public void endura(){
+        System.out.println("Endura!");
+    }
+
+    public void heresia(){
+        System.out.println("Heresia proferida!");
+    }
+
     }
 
     //JUDEU===============================================================================================
@@ -93,14 +117,20 @@ public abstract class classes {
     public class Judeu extends classes {
 
     public Judeu() {
-        forca = 4;
-        destreza = 5;
-        sabedoria = 8;
-        inteligencia = 7;
-        carisma = 5;
-        resistencia = 5;
-        fe = 8;
+        this.forca = 4;
+        this.destreza = 5;
+        this.inteligencia = 7;
+        this.carisma = 5;
+        this.resistencia = 5;
+        this.fe = 8;
         }
+
+    public void dinheiro(){
+        System.out.println("Te convenceu a dar seu dinheiro a ele e abriu um banco!");
+    }
+    public void cuspe(){
+        System.out.println("Cuspiu em você!");
+    }
     }
 
 }

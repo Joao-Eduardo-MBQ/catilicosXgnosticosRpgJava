@@ -1,6 +1,6 @@
 package src;
 import java.util.Scanner;
-
+import javax.swing.JFrame;
 import src.classes.Arqueiro;
 import src.classes.Bardo;
 import src.classes.Cavaleiro;
@@ -16,17 +16,21 @@ public class main {
         classes cls = null;
         classes base = new classes() {};
 
-    
         System.out.println("\n+-----------------------+");
         System.out.println("| \033[1mCatolicos X Gnosticos\033[0m |");
         System.out.println("+-----------------------+\n");
 
-        System.out.println("1 - Novo Jogo");
-        System.out.println("2 - Carregar");
-        System.out.println("3 - Sair");
-
+        System.out.println("1 - Criar Jogo");
+        System.out.println("2 - Sair");
+        
         r1 = scan.nextInt();
         scan.nextLine();
+
+        while(r1 < 1 || r1 > 2) {
+            System.out.println("Opção inválida! Por favor, escolha 1 para criar o jogo ou 2 para sair.");
+            r1 = scan.nextInt();
+            scan.nextLine();
+        }
 
         if(r1 == 1){
             System.out.println("\nDigite seu nome:");
@@ -36,6 +40,11 @@ public class main {
             r1 = scan.nextInt();
             scan.nextLine();
             
+            while(r1 < 1 || r1 > 6) {
+                System.out.println("Opção inválida! Por favor, escolha uma classe entre 1 e 6.");
+                r1 = scan.nextInt();
+                scan.nextLine();
+            }
             switch(r1) {
                 case 1:
                     cls = base.new Cavaleiro();
@@ -61,9 +70,14 @@ public class main {
 
             System.out.println("=======================================================================================================");
             System.out.println("Nome: "+p.getNome()+"\nClasse: "+p.getNomeClasse()+"\nNivel: "+p.getNivel()+"\nVida: "+p.getVida());
+            p.mostrarAtributos();
             System.out.println("=======================================================================================================");
+
+            jogo j = new jogo(p);
+    
+            j.iniciar();
         }
-        if(r1 == 3){
+        if(r1 == 2){
             System.out.println("\nSaindo...");
         }
         
