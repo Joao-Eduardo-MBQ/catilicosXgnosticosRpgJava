@@ -2,6 +2,7 @@ package src;
 
 public abstract class classes {
     protected int forca, destreza, sabedoria, inteligencia, carisma, resistencia, fe;
+    protected String esp;
     
     public void mostrarAtributos() {
         System.out.println("Força: " + forca);
@@ -10,10 +11,6 @@ public abstract class classes {
         System.out.println("Carisma: " + carisma);
         System.out.println("Resistência: " + resistencia);
         System.out.println("Fé: " + fe);
-    }
-
-    public void atacar() {
-        System.out.println("Atacou!");
     }
 
 
@@ -28,11 +25,9 @@ public abstract class classes {
         this.carisma = 6;
         this.resistencia = 8;
         this.fe = 5;
+        this.esp = "Especial: Corte de Honra!";
         }
-    
-    public void espadada(){
-        System.out.println("Espadada!");
-    }
+
     }
 
     //MONGE============================================================================================
@@ -46,11 +41,9 @@ public abstract class classes {
         this.carisma = 6;
         this.resistencia = 4;
         this.fe = 10;
+        this.esp = "Especial: Benção!";
         }
 
-    public void benca(){
-        System.out.println("Benção!");
-    }
     }
 
     //ARQUEIRO============================================================================================
@@ -64,11 +57,9 @@ public abstract class classes {
         this.carisma = 4;
         this.resistencia = 5;
         this.fe = 4;
+        this.esp = "Especial: Chuva de Flechas!";
         }
 
-    public void flechada(){
-        System.out.println("Flechada!");
-    }
     }
 
     //BARDO===============================================================================================
@@ -82,11 +73,9 @@ public abstract class classes {
         this.carisma = 10;
         this.resistencia = 4;
         this.fe = 5;
+        this.esp = "Especial: Canção de Batalha!";
         }
-    
-    public void cantanda(){
-        System.out.println("Cantada!");
-    }
+
     }
 
     //GNOSTICO============================================================================================
@@ -100,15 +89,8 @@ public abstract class classes {
         this.carisma = 4;
         this.resistencia = 3;
         this.fe = 2;
+        this.esp = "Especial: Endura!";
         }
-
-    public void endura(){
-        System.out.println("Endura!");
-    }
-
-    public void heresia(){
-        System.out.println("Heresia proferida!");
-    }
 
     }
 
@@ -123,14 +105,9 @@ public abstract class classes {
         this.carisma = 5;
         this.resistencia = 5;
         this.fe = 8;
+        this.esp = "Especial: Roubou seu dinheiro e abriu um banco para te endividar!";
         }
 
-    public void dinheiro(){
-        System.out.println("Te convenceu a dar seu dinheiro a ele e abriu um banco!");
-    }
-    public void cuspe(){
-        System.out.println("Cuspiu em você!");
-    }
     }
 
 }
