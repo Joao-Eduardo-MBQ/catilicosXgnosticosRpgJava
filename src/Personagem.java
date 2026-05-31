@@ -1,6 +1,9 @@
 package src;
 
+
 public class Personagem {
+    public static final String RESET = "\u001B[0m";
+    public static final String YELLOW = "\u001B[33m";
     private String nome;
     private int vida = 70;
     private int nivel = 1;
@@ -12,7 +15,7 @@ public class Personagem {
         if (this.xp >= 100) {
             this.nivel++;
             this.xp -= 100;
-            System.out.println("Parabéns! Você subiu para o nível " + this.nivel + "!");
+            System.out.println(YELLOW + "Parabéns! Você subiu para o nível " + this.nivel + "!" + RESET);
         }
     }
 
@@ -27,6 +30,26 @@ public class Personagem {
         this.nome = nome;
         this.clas= clas;
         this.esp = clas.esp;
+    }
+
+    public int getInteligencia() { 
+        return clas.inteligencia; 
+    }
+
+    public int getDestreza() { 
+        return clas.destreza; 
+    }
+
+    public int getCarisma() { 
+        return clas.carisma; 
+    }
+
+    public int getResistencia() { 
+        return clas.resistencia; 
+    }
+    
+    public int getFe() { 
+        return clas.fe; 
     }
 
     public void especial() {

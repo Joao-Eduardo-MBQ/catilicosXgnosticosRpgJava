@@ -78,22 +78,6 @@ public abstract class classes {
 
     }
 
-    //GNOSTICO============================================================================================
-
-    public class Gnostico extends classes {
-
-    public Gnostico() {
-        this.forca = 3;
-        this.destreza = 4;
-        this.inteligencia = 8;
-        this.carisma = 4;
-        this.resistencia = 3;
-        this.fe = 2;
-        this.esp = "Especial: Endura!";
-        }
-
-    }
-
     //JUDEU===============================================================================================
 
     public class Judeu extends classes {

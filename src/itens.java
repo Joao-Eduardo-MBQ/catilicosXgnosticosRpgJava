@@ -31,7 +31,7 @@ public class itens {
 
     public void usarPoçãoVida(Personagem p) {
         if (poçãoVida > 0) {
-            p.setVida(p.getVida() + 50);
+            p.setVida(p.getVida() + 10);
             poçãoVida--;
             System.out.println("\n===========================================================================");  
             System.out.println("Você usou uma poção de vida! Vida atual: " + p.getVida());

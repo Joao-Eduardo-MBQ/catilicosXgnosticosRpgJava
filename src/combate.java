@@ -64,7 +64,7 @@ public class combate {
 
             System.out.println(
                     RED +
-                            "\n☠ " + inimigo.getNome() +
+                            "\n " + inimigo.getNome() +
                             RESET);
 
             System.out.println(
@@ -77,7 +77,7 @@ public class combate {
 
             System.out.println(
                     GREEN +
-                            "✠ " + p.getNome() +
+                            p.getNome() +
                             RESET);
 
             System.out.println(
@@ -95,9 +95,9 @@ public class combate {
                     CYAN +
                             "\n══════════════ AÇÕES ══════════════");
 
-            System.out.println("1 ⚔ Atacar");
-            System.out.println("2 🧪 Usar Item");
-            System.out.println("3 ✨ Especial");
+            System.out.println("1  Atacar");
+            System.out.println("2  Usar Item");
+            System.out.println("3  Especial");
 
             System.out.print("\nEscolha: " + RESET);
 
@@ -116,12 +116,12 @@ public class combate {
 
                     System.out.println(
                             GREEN +
-                                    "\n⚔ Você atacou!"
+                                    "\n Você atacou!"
                                     + RESET);
 
                     System.out.println(
                             YELLOW +
-                                    "➜ Dano causado: " +
+                                    " Dano causado: " +
                                     dano
                                     + RESET);
 
@@ -163,17 +163,84 @@ public class combate {
 
                         System.out.println(
                                 PURPLE +
-                                        "\n✦ HABILIDADE ESPECIAL ATIVADA ✦"
+                                        "\n HABILIDADE ESPECIAL ATIVADA "
                                         + RESET);
 
                         p.especial();
 
                         especialDisponivel--;
 
-                        inimigo.setForca(
-                                Math.max(1,
-                                        inimigo.getForca() - 5));
+                        switch (p.getNomeClasse()) {
 
+                            case "Cavaleiro":
+
+                                inimigo.setVida(
+                                        inimigo.getVida() - 25
+                                );
+                                p.setVida(
+                                        p.getVida()-5
+                                );
+
+                                System.out.println(
+                                        YELLOW +
+                                                "Dano causado: 25\n Vida do jogador reduzida: 5"
+                                                + RESET);
+
+                                break;
+
+                            case "Monge":
+
+                                inimigo.setForca(
+                                        inimigo.getForca() - 3);
+                                p.setVida(
+                                        p.getVida() + 10);
+
+                                System.out.println(
+                                        YELLOW +
+                                                "Força do inimigo reduzida: 3\n Vida restaurada: 10"
+                                                + RESET);
+
+                                break;
+
+                            case "Arqueiro":
+
+                                inimigo.setVida(
+                                        inimigo.getVida() - 25);
+
+                                System.out.println(
+                                        YELLOW +
+                                                "Dano causado: 25"
+                                                + RESET);
+
+                                break;
+
+                            case "Bardo":
+
+                                p.setVida(
+                                        p.getVida() + 20);
+
+                                System.out.println(
+                                        YELLOW +
+                                                "Vida restaurada: 20"
+                                                + RESET);
+
+                                break;
+
+                            case "Judeu":
+
+                                itens.setDinheiro(
+                                        itens.getDinheiro() + 20);
+                                itens.setBomba(
+                                        itens.getBomba()+1
+                                );
+
+                                System.out.println(
+                                        YELLOW +
+                                                "Dinheiro roubado: 20\n Bomba obtida: 1"
+                                                + RESET);
+
+                                break;
+                        }
                     } else {
 
                         System.out.println(
@@ -206,7 +273,7 @@ public class combate {
 
                 System.out.println(
                         RED +
-                                "\n☠ " +
+                                "\n " +
                                 inimigo.getNome() +
                                 " atacou!"
                                 + RESET);
@@ -224,11 +291,11 @@ public class combate {
             } else {
 
                 int danoCritico =
-                        inimigo.getForca() * 2;
+                        inimigo.getForca() * 4;
 
                 System.out.println(
                         RED + BOLD +
-                                "\n☠ GOLPE CRÍTICO!"
+                                "\n GOLPE CRÍTICO!"
                                 + RESET);
 
                 System.out.println(
@@ -278,9 +345,9 @@ public class combate {
 
             System.out.println(
                     YELLOW +
-                            "\n+50 EXP"
+                            "\n+100 EXP"
                             + RESET);
-            p.ganharXP(50);
+            p.ganharXP(100);
         }
     }
 }

@@ -111,12 +111,11 @@ public class main {
             RESET
         );
 
-        System.out.println("⚔  1 - Cavaleiro");
-        System.out.println("✝  2 - Monge");
-        System.out.println("🏹 3 - Arqueiro");
-        System.out.println("🎵 4 - Bardo");
-        System.out.println("☠  5 - Gnóstico");
-        System.out.println("✡  6 - Judeu");
+        System.out.println("  1 - Cavaleiro");
+        System.out.println("  2 - Monge");
+        System.out.println("  3 - Arqueiro");
+        System.out.println("  4 - Bardo");
+        System.out.println("  5 - Judeu");
 
         System.out.print("\n> ");
 
@@ -156,10 +155,6 @@ public class main {
                 break;
 
             case 5:
-                cls = base.new Gnostico();
-                break;
-
-            case 6:
                 cls = base.new Judeu();
                 break;
         }
